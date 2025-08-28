@@ -1,0 +1,46 @@
+# Core CAN communication
+python-can>=4.0.0
+cantools>=37.0.0
+
+# Command line interface
+click>=8.0.0
+
+# Logging and utilities
+colorlog>=6.0.0
+psutil>=5.8.0
+
+# Data analysis and visualization
+numpy>=1.21.0
+matplotlib>=3.5.0
+pandas>=1.3.0
+
+# Configuration and serialization
+pyyaml>=6.0
+jsonschema>=4.0.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Development tools
+black>=22.0.0
+flake8>=4.0.0
+mypy>=0.950
+
+# Optional hardware support
+# Uncomment based on your CAN interface:
+
+# For PCAN devices
+# python-can[pcan]
+
+# For SocketCAN (Linux)
+# python-can[socketcan]
+
+# For CANtact/gs_usb devices
+# python-can[gs_usb]
+
+# For Vector devices
+# python-can[vector]
+
+# For IXXAT devices
+# python-can[ixxat]
